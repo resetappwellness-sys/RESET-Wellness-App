@@ -1,0 +1,101 @@
+RESET v17 — cómo subirla a GitHub
+================================
+1. Sube TODOS los archivos de este zip (13 archivos), sueltos en la raíz, sin carpetas.
+   Si ya existen, GitHub los reemplaza (no hace falta borrar nada):
+   index.html, styles.css, app.js, media.js, recipes.js, jszip.min.js,
+   manifest.json, sw.js, icon-192.png, icon-512.png, icon-maskable-512.png,
+   apple-touch-icon.png, LEEME.txt
+2. Espera 1–2 minutos y abre la app. Si ves la versión anterior, ciérrala y ábrela de nuevo.
+
+RESET DATA (no va en GitHub)
+- Usa "RESET DATA.zip": 698 videos ordenados + el programa Anatoly. Un solo zip para todo.
+- En la app: Workout → Workout Planner → My Plan → abajo "Import videos (.zip)".
+- Al importar se borran los videos viejos y se guardan los nuevos. Todo queda solo en tu teléfono.
+
+NOVEDADES v17.5 (revisión completa)
+- Rutinas de recuperación y Mobility: nunca 2 variantes del mismo ejercicio (máx. 1 plank).
+- Stretch / Mobility / Yoga / Neck / Lower Back: cero ejercicios de silla (solo en "Chair Soft").
+- Gym: solo máquinas, cables, Smith, barra y mancuernas; calentamiento con 5 min de cardio en máquina y estiramiento completo al final.
+- Cambiar Gym/Home/Both en el asistente reinicia el plan de la semana.
+- "Move to tomorrow" no aparece en días de recuperación.
+- Anatoly: los 53 ejercicios tienen video (12 nombres enlazados al video equivalente).
+
+NOVEDADES v17.4
+- GYM = MÁQUINAS: los días de gym usan solo máquinas, poleas, Smith, barra y mancuernas. Nada de silla, bandas, peso corporal, flexiones ni planks.
+- Cada día de gym: calentamiento 5 min en máquina de cardio + movilidad, rutina de máquinas, y estiramiento completo al final (6 estiramientos reales).
+- Pregunta nueva "How do you want to finish your gym days?": Treadmill walk 10–15 min · Cardio HIIT (bici/remo) · Extra stretching · Bodyweight finisher · Nothing. Se suma después de la rutina.
+- Sin finisher automático (ni HIIT en casa).
+- HOME: peso corporal + solo lo que marques (bandas, silla, mancuernas, barra). Bandas y silla solo en casa.
+- Stretch/Mobility: estiramientos reales, sin silla (salvo en casa si marcaste silla).
+
+NOVEDADES v17.3
+- Más variedad: nunca 2 ejercicios de la misma "familia" en una sesión (ej. 3 planks, 2 hammer curls, 2 bench press).
+- Días de Mobility/Stretch/Yoga recorren todo el cuerpo: cuello, hombros, espalda, caderas, piernas, cuádriceps y costados.
+- Mobility & Back care: 3 ejercicios suaves de espalda baja (sin planks) + estiramiento de cuerpo completo.
+- Yoga con lower back care o tras mucho tiempo sin entrenar: sin posturas avanzadas (crow, shoulder stand, plow…).
+- Calentamiento, vuelta a la calma y HIIT también variados.
+
+NOVEDADES v17.1
+- Días de recuperación: siempre 2 rondas con 15 s de descanso entre ejercicios y 45 s entre rondas. Ejercicios variados (6–15 según el tiempo). Mobility/Stretch/Soft 45 s, Yoga 60 s. HIIT 6 × 40/20, máx. 4 rondas. Duran ~16–31 min.
+- Rutinas de Mobility & Flexibility: 15 s de descanso entre ejercicios.
+
+NOVEDADES v17
+- Build my routine: nueva pantalla "Plan your week": para cada día eliges Gym, Home, HIIT, Yoga, Stretch, Mobility, Home soft, Cardio o Rest. Con "Both" decides cuántos días de gym y cuántos de casa (ej. 3 gym + 2 home).
+- "How do you want to split it?" ahora es una lista con explicación de cada opción.
+- Preguntas de minutos más claras: duración al EMPEZAR → tu META final → en cuánto tiempo pasar de X a Y min.
+- "Want extra work on a muscle group?" (antes "Anything to bring up?").
+- ⏭ "Can’t today? Move to tomorrow": mueve el entrenamiento de hoy a mañana; la semana se corre un día hasta el siguiente día de descanso/recuperación. Botón Undo. También en Home (icono ⏭).
+- Anatoly: solo RESET DATA.zip, nada más que importar.
+
+NOVEDADES v16
+- Recetario nuevo: 353 recetas originales RESET.
+  · 🥗 Healthy: 203 (tus 200 de antes rehechas + nuevas) · Breakfast 50 · Lunch 66 · Dinner 66 · Snacks/Smoothies 21.
+  · 🌾 Dairy, Gluten & Sugar Free: 150 · Breakfast 30 · Lunch 45 · Dinner 45 · Snack 30.
+- Cada receta: gramos exactos + medida casera, salsa/aderezo/marinado propio, pasos detallados, tiempo, nevera/congelador.
+- Macros REALES: la app los calcula con los gramos × valores USDA por 100 g (kcal, proteína, carbos, fibra, azúcar, grasa, grasa saturada, sodio).
+- Multiplicador ×1 ×2 ×4 ×6 ×8: recalcula cantidades y muestra la nutrición por ración y del total (meal prep).
+- Botones en cada receta: Add to Shopping (multiplicado), Add to today, Log to diary, Save ★.
+- Plan: Breakfast · Lunch · Snack · Dinner por día, total de kcal y proteína por día, y "Add this week to Shopping" ×1/×2/×4 que suma gramos por ingrediente.
+- "Mine" + 📋 Paste a recipe: pegas una receta (de tu libro o web), RESET separa ingredientes y pasos y calcula macros aproximados. Solo en tu teléfono.
+
+NOVEDADES v15
+- Health vuelve a ser 1 página: Workout (Planner + Mobility) y Nutrition (Meals, Nutrition, Fasting, Water).
+- My Plan: solo 🛠️ Build my routine, 🏆 Anatoly y ⚡ 1 Day Workout. Eliminados Personalized G/M, RESET classic, plantillas y niveles.
+- Build my routine (1 pregunta por pantalla): Gym/Home/Ambos · equipo en casa · objetivo · tiempo sin entrenar · días · qué hacer los otros días (HIIT, Yoga, Stretch, Mobility, Home soft, Cardio, Rest) · tipo de rutina (Recomendada, Full Body, Upper/Lower, Push/Pull/Legs, Pairs, Isolation, Compound) · superseries · minutos inicio → meta y en cuánto tiempo · 🛡️ Lower back care · músculos a reforzar · duración · inicio.
+- Rampa de minutos: la forma más rápida pero sana (máx. +15 min cada 2 semanas).
+- Superseries (ganar músculo) y circuitos (perder grasa) · calentamiento y estiramiento con tus videos · finisher HIIT · cardio en 120 min.
+- Cada sesión cabe en los minutos elegidos (se ajustan ejercicios y series).
+- Ejercicios rotan cada 4 semanas, sin repetir en la semana, semana suave cada 6.
+- Lower back care: −40 % piernas, sin cargas pesadas en la columna, ejercicios de espalda baja en cada sesión.
+- 🔄 Busy? Swap: cada ejercicio tiene 2–3 alternativas en el reproductor.
+- ⬆️ Si llegaste al tope de reps, te sugiere +2,5 kg.
+- 1 Day Workout: dónde, minutos y foco. Queda en tu historial y NO cambia tu rutina.
+
+NOVEDADES v14
+- IMPORTANTE: la app empieza desde CERO (hábitos, tareas, diario, pesos, planes…). Tu backup del 8-dic sigue en tu carpeta.
+- Barra de abajo: Home · To do · Workout · Nutrition · Growth · Progress. Profile se abre con ⚙️.
+- Workout: Workout Planner (My Plan · Library · Progress) y Mobility & Flexibility (rutinas hechas con tus videos de Stretch, Yoga y Chair).
+- Nutrition: Meal Planner, Nutrition, Fasting y Water.
+- Library con buscador y categorías: Gym Machines, Gym Free Weights, Bodyweight, Calisthenics, Resistance Bands, HIIT and Cardio, Yoga, Mobility and Stretch, Chair Soft.
+- Eliminadas todas las fotos antiguas de ejercicios: solo tus videos.
+- Home: Today's workout mínimo (nombre + ▶), hábitos como lista con check, "To do…", sin Evening routine ni Recipe idea.
+- To do (antes Plan): sin Routines.
+- Growth: solo Learning, Journaling y Mindset.
+- Pesos: cada serie se guarda al momento y se recuerda en días distintos y entre programas.
+- Master ahora se llama Anatoly.
+
+NOVEDADES v13
+- Meal Planner: pestañas Plan · Recipes · Dieta · Shopping.
+- Dieta: 55 recetas (20 Lunch, 15 Snack, 20 Dinner) solo con tus alimentos, para 1 persona.
+- Plan: cada día tiene Lunch · Snack · Dinner con menú desplegable (D = Dieta, R = recetas RESET).
+- Botón "Add this week to Shopping": suma las cantidades de todas las comidas de la semana.
+
+NOVEDADES v12
+- Personalized (G): 5 días · Lun Upper · Mar Stretch & Recovery · Mié Lower + Back care · Jue Full Compound · Vie Full Body + Arms.
+  Niveles Beginner / Intermediate / Advanced / Master. Duración 4, 8, 12 semanas, 180 o 360 días (estos suben de nivel solos cada 3 meses).
+- Personalized (M): Daily (Upper/Lower/Full) o 1 semana / 4 / 8 semanas con 3–6 días (U L F · U L F Core · U L F Core F · U L F U L F).
+- Gym y Bandas: 2 a 6 días · 1 semana a 1 año.
+- Solo ejercicios con video · sin repetir ejercicios en la semana · rotan cada 4 semanas · espalda baja en cada sesión (🛡️).
+- Toca cualquier ejercicio: video, gráfica de tus pesos, historial y "Save set" sin abrir el reproductor.
+- Botón "🌿 Lighter week" en Intermediate/Advanced, Gym y Bandas.
+- Anatoly sale de Gym: ahora es Master dentro de Personalized (G). Si tenías Anatoly activo, pasa a Master solo.
